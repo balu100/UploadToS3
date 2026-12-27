@@ -1,0 +1,6 @@
+endpoint_url=https://s3.example.com
+bucket=my-upload-bucket
+region=us-east-1
+public_base_url=https://s3.example.com
+prefix=uploads
+overwrite=rename
