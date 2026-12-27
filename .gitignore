@@ -1,0 +1,17 @@
+.build/
+bin/
+obj/
+runtime/
+.vs/
+*.exe
+*.dll
+*.log
+*.msix
+*.cer
+*.pfx
+*.pem
+*.key
+s5cmdconfig.txt
+s5cmd-credentials*
+.aws/
+.env*
